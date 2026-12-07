@@ -95,7 +95,7 @@ export default function QuienesSomos() {
             <div className="flex flex-col items-center text-center md:text-left md:flex-row md:items-start gap-6">
               <div className="flex-shrink-0">
                 <div className="w-40 h-40 rounded-full overflow-hidden shadow-lg mx-auto relative" style={{ background: 'var(--gray-200)', border: '4px solid var(--blue-pale)' }}>
-                  <Image src="/equipo/jorge.jpg" alt="Jorge Arango" fill sizes="160px" style={{ objectFit: 'cover', objectPosition: 'center top' }} />
+                  <Image src="/equipo/jorge-arango.jpg" alt="Jorge Arango" fill sizes="160px" style={{ objectFit: 'cover', objectPosition: 'center top' }} />
                 </div>
               </div>
               <div>
@@ -129,6 +129,28 @@ export default function QuienesSomos() {
                 <div className="flex flex-wrap gap-2 justify-center md:justify-start">
                   <span className="px-3 py-1 rounded-full text-xs font-semibold" style={{ background: 'var(--blue-bg)', color: 'var(--blue-mid)' }}>Legal-Tech</span>
                   <span className="px-3 py-1 rounded-full text-xs font-semibold" style={{ background: 'var(--blue-bg)', color: 'var(--blue-mid)' }}>Propiedad Intelectual</span>
+                </div>
+              </div>
+            </div>
+
+            {/* David Mendoza */}
+            <div className="flex flex-col items-center text-center md:text-left md:flex-row md:items-start gap-6">
+              <div className="flex-shrink-0">
+                <div className="w-40 h-40 rounded-full overflow-hidden shadow-lg mx-auto relative" style={{ background: 'var(--gray-200)', border: '4px solid var(--blue-pale)' }}>
+                  <Image src="/equipo/david-mendoza.jpg" alt="David Mendoza" fill sizes="160px" style={{ objectFit: 'cover', objectPosition: 'center top' }} />
+                </div>
+              </div>
+              <div>
+                <h3 className="text-2xl font-bold" style={{ color: 'var(--blue-dark)', fontFamily: 'Raleway, sans-serif' }}>David Mendoza</h3>
+                <p className="font-semibold mb-1" style={{ color: 'var(--teal-mid)' }}>Socio & CTO</p>
+                <a href="mailto:david.mendoza@emcotic.com" className="text-sm mb-3 block" style={{ color: 'var(--gray-600)', textDecoration: 'none' }}>david.mendoza@emcotic.com</a>
+                <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--text-light)' }}>
+                  Ingeniero de Sistemas y Magíster en Ingeniería de Software. Desarrolla aplicaciones web y móviles escalables, desde el diseño de la solución hasta su despliegue y mantenimiento, e integra inteligencia artificial en productos y automatizaciones. Certificado por AWS en arquitectura de soluciones, seguridad e inteligencia artificial.
+                </p>
+                <div className="flex flex-wrap gap-2 justify-center md:justify-start">
+                  <span className="px-3 py-1 rounded-full text-xs font-semibold" style={{ background: 'var(--blue-bg)', color: 'var(--blue-mid)' }}>Ingeniería de Software</span>
+                  <span className="px-3 py-1 rounded-full text-xs font-semibold" style={{ background: 'var(--blue-bg)', color: 'var(--blue-mid)' }}>Inteligencia Artificial</span>
+                  <span className="px-3 py-1 rounded-full text-xs font-semibold" style={{ background: 'var(--blue-bg)', color: 'var(--blue-mid)' }}>Arquitectura Cloud</span>
                 </div>
               </div>
             </div>

@@ -1,6 +1,8 @@
 import Head from 'next/head';
-import Link from 'next/link';
 import { useState } from 'react';
+import { PHONES, whatsappLink } from '../lib/whatsapp';
+
+const DSME_LINK = whatsappLink(PHONES.jorge, 'Hola, vengo de la web de Emcotic y me gustaría solicitar un Diagnóstico DSME.');
 
 export default function Servicios() {
   // Estado inicial apuntando al nuevo producto estrella
@@ -295,11 +297,9 @@ export default function Servicios() {
         <p className="text-gray-400 mb-8 max-w-2xl mx-auto">
           No dejes que el "Asesino Silencioso" detenga tu crecimiento. Hablemos hoy mismo.
         </p>
-        <Link href="/contacto">
-          <a className="inline-block bg-yellow-500 hover:bg-yellow-400 text-slate-900 font-bold py-4 px-12 rounded-full shadow-lg transform transition hover:scale-105">
-            Solicitar Diagnóstico DSME
-          </a>
-        </Link>
+        <a href={DSME_LINK} target="_blank" rel="noopener noreferrer" className="inline-block bg-yellow-500 hover:bg-yellow-400 text-slate-900 font-bold py-4 px-12 rounded-full shadow-lg transform transition hover:scale-105">
+          Solicitar Diagnóstico DSME
+        </a>
       </section>
     </div>
   );
