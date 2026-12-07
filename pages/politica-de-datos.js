@@ -159,10 +159,8 @@ export default function PoliticaDeDatos() {
           </Section>
 
           <div className="text-center mt-12">
-            <Link href="/">
-              <a className="text-emcotic-blue hover:text-emcotic-cyan font-bold text-lg">
-                &larr; Volver al Inicio
-              </a>
+            <Link href="/" className="text-emcotic-blue hover:text-emcotic-cyan font-bold text-lg">
+              &larr; Volver al Inicio
             </Link>
           </div>
         </div>

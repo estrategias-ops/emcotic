@@ -27,9 +27,7 @@ export default function CookieBanner() {
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center">
         <p className="text-sm mb-4 md:mb-0">
           Utilizamos cookies para mejorar tu experiencia. Al continuar, aceptas nuestra 
-          <Link href="/politica-de-datos">
-            <a className="text-emcotic-cyan underline ml-1">Política de Datos</a>
-          </Link>.
+          <Link href="/politica-de-datos" className="text-emcotic-cyan underline ml-1">Política de Datos</Link>.
         </p>
         <button
           onClick={handleAccept}
